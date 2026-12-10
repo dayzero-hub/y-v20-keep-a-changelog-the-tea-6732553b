@@ -2,6 +2,9 @@
 
 Newest first. One line per change, with the date it landed.
 
+## 2026-03-12
+- Print how many pr in a git 
+
 ## 2026-02-11
 - Print how many lines are in stock alongside the list.
 
