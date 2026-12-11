@@ -2,6 +2,9 @@
 
 Newest first. One line per change, with the date it landed.
 
+## 2026-06-25
+-  Added changelog entry linked to issue #3  
+
 ## 2026-05-25
 - Last pr in a git
 
