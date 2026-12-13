@@ -2,6 +2,8 @@
 
 Newest first. One line per change, with the date it landed.
 
+## 2026-12-20
+- Your description (#5) where #5 is the issue number for this ticket.
 ## 2026-12-14
 - Added changelog entry for issue (#3)
 
