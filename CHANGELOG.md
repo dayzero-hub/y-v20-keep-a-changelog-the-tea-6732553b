@@ -2,8 +2,14 @@
 
 Newest first. One line per change, with the date it landed.
 
-## 2026-05-22
-- Third Version: Stock is left
+## 2026-12-13
+- Added third changelog entry linked to issue (#3)
+
+## 2026-06-25
+-  Added changelog entry linked to issue #3  
+
+## 2026-05-25
+- Last pr in a git
 
 ## 2026-04-22
 - Second version: Print how many pr in a git 
