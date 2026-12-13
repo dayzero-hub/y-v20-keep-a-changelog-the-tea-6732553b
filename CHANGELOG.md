@@ -3,7 +3,7 @@
 Newest first. One line per change, with the date it landed.
 
 ## 2026-12-13
-- Added third changelog entry linked to issue (#3)
+- Added third changelog entry linked to issue (#5)
 
 ## 2026-06-25
 -  Added changelog entry linked to issue #3  
