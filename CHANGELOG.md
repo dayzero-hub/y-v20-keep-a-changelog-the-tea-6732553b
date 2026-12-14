@@ -3,7 +3,11 @@
 Newest first. One line per change, with the date it landed.
 
 ## 2026-12-14
+<<<<<<< HEAD
 - Added changelog entry for issue (#3) some modify
+=======
+- Added changelog entry for issue (#3)
+>>>>>>> origin/main
 
 ## 2026-12-13
 - Added third changelog entry linked to issue (#3)
