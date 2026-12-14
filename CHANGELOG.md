@@ -2,8 +2,11 @@
 
 Newest first. One line per change, with the date it landed.
 
+## 2026-12-15
+- Added second changelog entry for issue (#3)
+
 ## 2026-12-14
-- Added changelog entry for issue (#3) 
+- Added changelog entry for issue (#3)
 
 ## 2026-12-13
 - Added third changelog entry linked to issue (#3)
