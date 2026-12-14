@@ -3,10 +3,7 @@
 Newest first. One line per change, with the date it landed.
 
 Method to write:-
- Entries go at the top, newest first; each is one line with a date and what changed; include the issue number if there is one.
- Organise the files in chronology [newest->top]. Don't change the    previous history.
- Add a meaningful and clearly stated issue in point 
- Make a new branch for every new entry and push it locally
+Add new entries at the top of the changelog, keeping the newest changes first. Use the date in YYYY-MM-DD format and describe each change in one clear line. If the change is linked to an issue, include its issue number in parentheses.
 
 
 ## 2026-12-15
